@@ -1,1 +1,1 @@
-{"streams": [{"url": "http://23.237.104.106:8080/USA_FXX/index.m3u8", "name": "US Live TV", "title": "FXX (1080p)", "behaviorHints": {"notWebReady": true}}]}
+{"streams": [{"url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0", "name": "US Live TV", "title": "FXX (1080p)", "behaviorHints": {"notWebReady": true}}]}
